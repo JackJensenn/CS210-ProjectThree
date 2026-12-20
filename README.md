@@ -10,12 +10,11 @@ Date: December 20, 2026
 
 ## Files in This Project
 
+- CS210_ProjectThree_Documentation_JackJensen.pdf: project documentation with output screenshots
 - GroceryTracker.h: class declaration
 - GroceryTracker.cpp: class implementation
 - main.cpp: menu and program flow
 - CS210_Project_Three_Input_File.txt: purchase records
-- frequency.dat: backup file created automatically when the program runs
-
 ---
 
 ## Project Summary
